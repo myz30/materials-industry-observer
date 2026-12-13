@@ -15,3 +15,17 @@ report_date,period,industry_or_product,metric,value,unit,comparison_type,statist
 2026-12-06,2026-11,中国制造业,新订单指数,49.4,percent,level,国家统计局季调PMI分项,https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html,official_checked_2026-12-13
 2026-12-06,2026-11,中国制造业,原材料库存指数,47.8,percent,level,国家统计局季调PMI分项,https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html,official_checked_2026-12-13
 2026-12-06,2026-11,中国制造业,从业人员指数,48.3,percent,level,国家统计局季调PMI分项,https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html,official_checked_2026-12-13
+2026-12-13,2026-11,全国工业,出厂价格涨跌幅,5.3,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,全国工业,出厂价格涨跌幅,-0.3,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,全国工业,购进价格涨跌幅,8.4,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,全国工业,购进价格涨跌幅,0.4,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化工原料类,购进价格涨跌幅,19,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化工原料类,购进价格涨跌幅,1,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化学原料和化学制品制造业,出厂价格涨跌幅,17.5,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化学原料和化学制品制造业,出厂价格涨跌幅,0.2,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化学纤维制造业,出厂价格涨跌幅,16.2,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,化学纤维制造业,出厂价格涨跌幅,-0.1,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,橡胶和塑料制品业,出厂价格涨跌幅,4.1,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,橡胶和塑料制品业,出厂价格涨跌幅,0.7,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,汽车制造业,出厂价格涨跌幅,-2.1,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-13,2026-11,汽车制造业,出厂价格涨跌幅,-0.6,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
