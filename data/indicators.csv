@@ -29,3 +29,16 @@ report_date,period,industry_or_product,metric,value,unit,comparison_type,statist
 2026-12-13,2026-11,橡胶和塑料制品业,出厂价格涨跌幅,0.7,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
 2026-12-13,2026-11,汽车制造业,出厂价格涨跌幅,-2.1,percent,yoy,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
 2026-12-13,2026-11,汽车制造业,出厂价格涨跌幅,-0.6,percent,mom,国家统计局工业生产者价格调查,https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html,official_checked_2026-12-13
+2026-12-20,2026-11,规模以上工业,工业增加值增速,4.6,percent,yoy,全国规模以上工业实际同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,规模以上工业,工业增加值增速,0.31,percent,mom,全国规模以上工业季调环比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,化学原料和化学制品制造业,工业增加值增速,-1.2,percent,yoy,全国规模以上工业实际同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,计算机通信和其他电子设备制造业,工业增加值增速,21.9,percent,yoy,全国规模以上工业实际同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,高技术制造业,工业增加值增速,18.3,percent,yoy,全国规模以上工业实际同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,乙烯,产量,338,万吨,level,全国规模以上工业实物产量,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,乙烯,产量增速,-4.1,percent,yoy,全国规模以上工业实物产量同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,汽车,产量,309.7,万辆,level,全国规模以上工业实物产量,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,汽车,产量增速,-12.7,percent,yoy,全国规模以上工业实物产量同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,新能源汽车,产量,208.7,万辆,level,全国规模以上工业实物产量,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-11,新能源汽车,产量增速,12.2,percent,yoy,全国规模以上工业实物产量同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html,official_checked_2026-12-20
+2026-12-20,2026-01_to_2026-11,制造业,固定资产投资增速,-3.7,percent,yoy,全国固定资产投资不含农户累计可比口径,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html,official_checked_2026-12-20
+2026-12-20,2026-01_to_2026-11,知识产权产品,投资增速,9.4,percent,yoy,全国固定资产投资统计累计同比,https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html,official_checked_2026-12-20
